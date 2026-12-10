@@ -2,9 +2,14 @@
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
 <plist version="1.0">
 <dict>
-	<key>NSUserActivityTypes</key>
+	<key>INAlternativeAppNames</key>
 	<array>
-		<string>AddFoodIntent</string>
+		<dict>
+			<key>INAlternativeAppName</key>
+			<string>I Just Ate</string>
+			<key>INAlternativeAppNamePronunciationHint</key>
+			<string>I just ate</string>
+		</dict>
 	</array>
 </dict>
 </plist>

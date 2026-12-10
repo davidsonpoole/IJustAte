@@ -3,126 +3,72 @@
 	archiveVersion = 1;
 	classes = {
 	};
-	objectVersion = 55;
+	objectVersion = 56;
 	objects = {
 
 /* Begin PBXBuildFile section */
-		AC0477562917FA2700EA6ABC /* LogEntity.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC04774E2917FA2700EA6ABC /* LogEntity.swift */; };
-		AC0477572917FA2700EA6ABC /* LogEntity.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC04774E2917FA2700EA6ABC /* LogEntity.swift */; };
-		AC04775A2917FA2700EA6ABC /* GoalEntity.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC0477502917FA2700EA6ABC /* GoalEntity.swift */; };
-		AC04775E2917FA2700EA6ABC /* UserEntity.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC0477522917FA2700EA6ABC /* UserEntity.swift */; };
-		AC0477622917FA2700EA6ABC /* LoggedFoodEntity.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC0477542917FA2700EA6ABC /* LoggedFoodEntity.swift */; };
-		AC0477632917FA2700EA6ABC /* LoggedFoodEntity.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC0477542917FA2700EA6ABC /* LoggedFoodEntity.swift */; };
-		AC04776A29180FF900EA6ABC /* LogCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC04776929180FF800EA6ABC /* LogCard.swift */; };
-		AC04776C29181C1C00EA6ABC /* IJustAteProps.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC04776B29181C1C00EA6ABC /* IJustAteProps.swift */; };
-		AC04776D29181C1C00EA6ABC /* IJustAteProps.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC04776B29181C1C00EA6ABC /* IJustAteProps.swift */; };
-		4C7346298E6B9912532AF3DD /* ServerConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = E0FF50D1FC9C55500D5C1DDA /* ServerConfig.swift */; };
-		31669CAD04DA0F23EA8A8380 /* ServerConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = E0FF50D1FC9C55500D5C1DDA /* ServerConfig.swift */; };
-		AC04776F291DB2C600EA6ABC /* LoggedFoodItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC04776E291DB2C600EA6ABC /* LoggedFoodItem.swift */; };
-		AC047772291DE87300EA6ABC /* ServerUpdateMessage.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC047771291DE87300EA6ABC /* ServerUpdateMessage.swift */; };
-		AC047773291E86D600EA6ABC /* ServerUpdateMessage.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC047771291DE87300EA6ABC /* ServerUpdateMessage.swift */; };
-		AC109C472926C202009166A3 /* GoalEntity.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC0477502917FA2700EA6ABC /* GoalEntity.swift */; };
-		AC109C482926C205009166A3 /* UserEntity.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC0477522917FA2700EA6ABC /* UserEntity.swift */; };
-		AC109C492926C32A009166A3 /* User+PreviewProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = ACF060892881AC0A002D3017 /* User+PreviewProvider.swift */; };
-		AC10B7BA2892C731000CFDE1 /* CustomButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC10B7B92892C731000CFDE1 /* CustomButton.swift */; };
-		AC10B7BC2892C763000CFDE1 /* Utils.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC10B7BB2892C763000CFDE1 /* Utils.swift */; };
-		AC10B7BE2892C7A6000CFDE1 /* SwipableLogContainer.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC10B7BD2892C7A6000CFDE1 /* SwipableLogContainer.swift */; };
-		AC45AAA92915AA0100D3C71A /* FoodEntity.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC45AAA72915AA0100D3C71A /* FoodEntity.swift */; };
-		AC45AAAA2915AA0100D3C71A /* FoodEntity.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC45AAA72915AA0100D3C71A /* FoodEntity.swift */; };
-		AC47246A28D1076900076E74 /* PersistentHistoryObserver.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC47246928D1076900076E74 /* PersistentHistoryObserver.swift */; };
-		AC47246C28D122E100076E74 /* PersistentContainer.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC47246B28D122E100076E74 /* PersistentContainer.swift */; };
-		AC47246D28D122E100076E74 /* PersistentContainer.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC47246B28D122E100076E74 /* PersistentContainer.swift */; };
-		AC47246E28D1248200076E74 /* PersistentHistoryObserver.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC47246928D1076900076E74 /* PersistentHistoryObserver.swift */; };
-		AC9D57D2285D0C8B007956D2 /* IJustAteApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC9D57D1285D0C8B007956D2 /* IJustAteApp.swift */; };
-		AC9D57D4285D0C8B007956D2 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC9D57D3285D0C8B007956D2 /* ContentView.swift */; };
-		AC9D57D6285D0C8D007956D2 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = AC9D57D5285D0C8D007956D2 /* Assets.xcassets */; };
-		AC9D57D9285D0C8D007956D2 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = AC9D57D8285D0C8D007956D2 /* Preview Assets.xcassets */; };
-		AC9D57DB285D0C8D007956D2 /* IJustAteViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC9D57DA285D0C8D007956D2 /* IJustAteViewModel.swift */; };
-		AC9D57DE285D0C8D007956D2 /* IJustAte.xcdatamodeld in Sources */ = {isa = PBXBuildFile; fileRef = AC9D57DC285D0C8D007956D2 /* IJustAte.xcdatamodeld */; };
-		ACBB9D1928BBA19F00A36955 /* Intents.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = ACBB9D1828BBA19F00A36955 /* Intents.framework */; };
-		ACBB9D2028BBA19F00A36955 /* IJustAteIntent.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = ACBB9D1628BBA19F00A36955 /* IJustAteIntent.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
-		ACD4D87628C269D400D97F61 /* Intents.intentdefinition in Sources */ = {isa = PBXBuildFile; fileRef = ACD4D87528C269D400D97F61 /* Intents.intentdefinition */; };
-		ACD4D87728C269D400D97F61 /* Intents.intentdefinition in Sources */ = {isa = PBXBuildFile; fileRef = ACD4D87528C269D400D97F61 /* Intents.intentdefinition */; };
-		ACD4D87E28C285AA00D97F61 /* IntentHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = ACD4D87D28C285AA00D97F61 /* IntentHandler.swift */; };
-		ACD4D87F28C285BF00D97F61 /* IntentHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = ACD4D87D28C285AA00D97F61 /* IntentHandler.swift */; };
-		ACD4D88028C285E900D97F61 /* IJustAteViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC9D57DA285D0C8D007956D2 /* IJustAteViewModel.swift */; };
-		ACD4D88128C28A1000D97F61 /* IJustAte.xcdatamodeld in Sources */ = {isa = PBXBuildFile; fileRef = AC9D57DC285D0C8D007956D2 /* IJustAte.xcdatamodeld */; };
-		ACD4D88228C28A2300D97F61 /* Utils.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC10B7BB2892C763000CFDE1 /* Utils.swift */; };
-		ACF060862881A2FC002D3017 /* LoginView.swift in Sources */ = {isa = PBXBuildFile; fileRef = ACF060852881A2FC002D3017 /* LoginView.swift */; };
-		ACF060882881A3F0002D3017 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = ACF060872881A3F0002D3017 /* HomeView.swift */; };
-		ACF0608A2881AC0A002D3017 /* User+PreviewProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = ACF060892881AC0A002D3017 /* User+PreviewProvider.swift */; };
-		ACF25D86287E016F00D7BFF2 /* FoodDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = ACF25D85287E016F00D7BFF2 /* FoodDetailView.swift */; };
-		ACF25D88287E017300D7BFF2 /* LogDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = ACF25D87287E017300D7BFF2 /* LogDetailView.swift */; };
-		ACF25D8A287E017A00D7BFF2 /* NewFoodView.swift in Sources */ = {isa = PBXBuildFile; fileRef = ACF25D89287E017A00D7BFF2 /* NewFoodView.swift */; };
-		ACF25D8C287E017F00D7BFF2 /* FoodList.swift in Sources */ = {isa = PBXBuildFile; fileRef = ACF25D8B287E017F00D7BFF2 /* FoodList.swift */; };
-		ACF25D97287E13DA00D7BFF2 /* Log+PreviewProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = ACF25D96287E13DA00D7BFF2 /* Log+PreviewProvider.swift */; };
-		ACF25D99287E151500D7BFF2 /* Food+PreviewProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = ACF25D98287E151500D7BFF2 /* Food+PreviewProvider.swift */; };
+		029A01C74F73357FA7E24C4E /* IJustAteShortcuts.swift in Sources */ = {isa = PBXBuildFile; fileRef = 80856B8318E9295BE717E367 /* IJustAteShortcuts.swift */; };
+		02F83F55D464F38B31991F45 /* LogPlatePhotoIntent.swift in Sources */ = {isa = PBXBuildFile; fileRef = 15928B8A3D45C780F79BC50C /* LogPlatePhotoIntent.swift */; };
+		07A0EB681D0A4B00D653BF84 /* LoggedFoodEntity.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2AD5411854B0DC524283FD57 /* LoggedFoodEntity.swift */; };
+		1FD552D73C2FFCE12058A070 /* DayLogView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4C7B2CF306ADA8E7B8D106D8 /* DayLogView.swift */; };
+		2934F4223F57025AE7E4938C /* ServerAPI.swift in Sources */ = {isa = PBXBuildFile; fileRef = 135AB2D0BC9D86447A55D0AA /* ServerAPI.swift */; };
+		3B0F52FFC17D100CF63025A8 /* IJustAteApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8DD50685294953607F927AD9 /* IJustAteApp.swift */; };
+		491BF4A3FF8288221AD2F5B7 /* EntryDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA5755FAFA47CECD3C933D98 /* EntryDetailView.swift */; };
+		4D671793A35D7F59D732246C /* Macros.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0AE8CA6ADDC2BAFD46241389 /* Macros.swift */; };
+		5C724BAD9B7C14FDF10BA0F7 /* Persistence.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E1E483CB450263E3CA09658 /* Persistence.swift */; };
+		60399AD04B81F062CD78B1DF /* MacroSummaryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7502835BECA94D9BB1F48645 /* MacroSummaryView.swift */; };
+		6883D09BA3A04FB4D38CFACA /* Formatting.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B1A68AB3F22F7F7528C4A5E /* Formatting.swift */; };
+		8129F14CCED59281CFD62337 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = C2FEBCDB414EF6763D4EEE2C /* Preview Assets.xcassets */; };
+		813B1AAE01BE3A1ED5577305 /* ServerConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = A76F92223BDCE24F743C47E4 /* ServerConfig.swift */; };
+		8DD8E9D7EFB0111C56B3F134 /* NewFoodView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 775F07FBB2A0A0293706FE2A /* NewFoodView.swift */; };
+		9C519B1119547FC57CE14B55 /* FoodPickerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1FC0D5F2235FCB4808AE8F8 /* FoodPickerView.swift */; };
+		9C65E411AC22CFF7BFEDEEDF /* FoodEntity.swift in Sources */ = {isa = PBXBuildFile; fileRef = 46D121DBBBA8FD5C83CC3782 /* FoodEntity.swift */; };
+		A3C1FBC44743D19B746E9B75 /* PlateDraft.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0EF8902D4F146174E61FCB29 /* PlateDraft.swift */; };
+		A6070B9CF28E71610AA267AE /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A790BB479B2477E3A634A1EB /* Assets.xcassets */; };
+		B47CFFCED39996F025212A39 /* FoodAppEntity.swift in Sources */ = {isa = PBXBuildFile; fileRef = F9CCFE2130BE6CFEBF6BD1D9 /* FoodAppEntity.swift */; };
+		B6701697664DA501BF13FD7A /* CatalogSync.swift in Sources */ = {isa = PBXBuildFile; fileRef = F3384E0D85210EACB32D9CDC /* CatalogSync.swift */; };
+		CE7DD75141D7E8B6C7A5FC60 /* LogFoodIntent.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4A8C45D450366428966B497E /* LogFoodIntent.swift */; };
+		DC303917C79001E3E2E50C94 /* FoodStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3C476A1E64D014173D2C66C5 /* FoodStore.swift */; };
+		DD569D4A9D716DAD65DB33A6 /* PlateReviewView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA5289B23D138B3526A668E3 /* PlateReviewView.swift */; };
+		E6376546D71EDF15892D863D /* LogEntity.swift in Sources */ = {isa = PBXBuildFile; fileRef = E21723B8E06DF852AC66CA08 /* LogEntity.swift */; };
+		F397C52F7311E900C20527D8 /* IJustAte.xcdatamodeld in Sources */ = {isa = PBXBuildFile; fileRef = 2652B152CC4921AFD4FB82FE /* IJustAte.xcdatamodeld */; };
+		F561F4AC40E7AB1B191ABC79 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F4A35EEBB48575413F754CDF /* HomeView.swift */; };
+		FA1A1E4D6B441BE3354CC43E /* CameraPicker.swift in Sources */ = {isa = PBXBuildFile; fileRef = A76283F385DBCC262259DAC5 /* CameraPicker.swift */; };
 /* End PBXBuildFile section */
 
-/* Begin PBXContainerItemProxy section */
-		ACBB9D1E28BBA19F00A36955 /* PBXContainerItemProxy */ = {
-			isa = PBXContainerItemProxy;
-			containerPortal = AC9D57C6285D0C8B007956D2 /* Project object */;
-			proxyType = 1;
-			remoteGlobalIDString = ACBB9D1528BBA19F00A36955;
-			remoteInfo = CalorieCounterIntent;
-		};
-/* End PBXContainerItemProxy section */
-
-/* Begin PBXCopyFilesBuildPhase section */
-		ACBB9D2428BBA19F00A36955 /* Embed Foundation Extensions */ = {
-			isa = PBXCopyFilesBuildPhase;
-			buildActionMask = 2147483647;
-			dstPath = "";
-			dstSubfolderSpec = 13;
-			files = (
-				ACBB9D2028BBA19F00A36955 /* IJustAteIntent.appex in Embed Foundation Extensions */,
-			);
-			name = "Embed Foundation Extensions";
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-/* End PBXCopyFilesBuildPhase section */
-
 /* Begin PBXFileReference section */
-		AC04774E2917FA2700EA6ABC /* LogEntity.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LogEntity.swift; sourceTree = "<group>"; };
-		AC0477502917FA2700EA6ABC /* GoalEntity.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GoalEntity.swift; sourceTree = "<group>"; };
-		AC0477522917FA2700EA6ABC /* UserEntity.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserEntity.swift; sourceTree = "<group>"; };
-		AC0477542917FA2700EA6ABC /* LoggedFoodEntity.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoggedFoodEntity.swift; sourceTree = "<group>"; };
-		AC04776929180FF800EA6ABC /* LogCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LogCard.swift; sourceTree = "<group>"; };
-		AC04776B29181C1C00EA6ABC /* IJustAteProps.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IJustAteProps.swift; sourceTree = "<group>"; };
-		E0FF50D1FC9C55500D5C1DDA /* ServerConfig.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ServerConfig.swift; sourceTree = "<group>"; };
-		144D6BDA002F894A9C7F2261 /* ServerConfig.example.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ServerConfig.example.swift; sourceTree = "<group>"; };
-		AC04776E291DB2C600EA6ABC /* LoggedFoodItem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoggedFoodItem.swift; sourceTree = "<group>"; };
-		AC047771291DE87300EA6ABC /* ServerUpdateMessage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ServerUpdateMessage.swift; sourceTree = "<group>"; };
-		AC10B7B92892C731000CFDE1 /* CustomButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CustomButton.swift; sourceTree = "<group>"; };
-		AC10B7BB2892C763000CFDE1 /* Utils.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Utils.swift; sourceTree = "<group>"; };
-		AC10B7BD2892C7A6000CFDE1 /* SwipableLogContainer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SwipableLogContainer.swift; sourceTree = "<group>"; };
-		AC45AAA72915AA0100D3C71A /* FoodEntity.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FoodEntity.swift; sourceTree = "<group>"; };
-		AC47246928D1076900076E74 /* PersistentHistoryObserver.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PersistentHistoryObserver.swift; sourceTree = "<group>"; };
-		AC47246B28D122E100076E74 /* PersistentContainer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PersistentContainer.swift; sourceTree = "<group>"; };
 		AC9D57CE285D0C8B007956D2 /* IJustAte.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = IJustAte.app; sourceTree = BUILT_PRODUCTS_DIR; };
-		AC9D57D1285D0C8B007956D2 /* IJustAteApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IJustAteApp.swift; sourceTree = "<group>"; };
-		AC9D57D3285D0C8B007956D2 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
-		AC9D57D5285D0C8D007956D2 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
-		AC9D57D8285D0C8D007956D2 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
-		AC9D57DA285D0C8D007956D2 /* IJustAteViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IJustAteViewModel.swift; sourceTree = "<group>"; };
-		AC9D57DD285D0C8D007956D2 /* CalorieCounter.xcdatamodel */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcdatamodel; path = CalorieCounter.xcdatamodel; sourceTree = "<group>"; };
-		ACADD67C28BB9E1700E6531C /* IJustAte.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = IJustAte.entitlements; sourceTree = "<group>"; };
-		ACBB9D1628BBA19F00A36955 /* IJustAteIntent.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = IJustAteIntent.appex; sourceTree = BUILT_PRODUCTS_DIR; };
-		ACBB9D1828BBA19F00A36955 /* Intents.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Intents.framework; path = System/Library/Frameworks/Intents.framework; sourceTree = SDKROOT; };
-		ACBB9D1D28BBA19F00A36955 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
-		ACD4D87528C269D400D97F61 /* Intents.intentdefinition */ = {isa = PBXFileReference; lastKnownFileType = file.intentdefinition; path = Intents.intentdefinition; sourceTree = "<group>"; };
-		ACD4D87828C2800900D97F61 /* IJustAteIntent.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = IJustAteIntent.entitlements; sourceTree = "<group>"; };
-		ACD4D87D28C285AA00D97F61 /* IntentHandler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IntentHandler.swift; sourceTree = "<group>"; };
-		ACF060852881A2FC002D3017 /* LoginView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginView.swift; sourceTree = "<group>"; };
-		ACF060872881A3F0002D3017 /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
-		ACF060892881AC0A002D3017 /* User+PreviewProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "User+PreviewProvider.swift"; sourceTree = "<group>"; };
-		ACF25D85287E016F00D7BFF2 /* FoodDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FoodDetailView.swift; sourceTree = "<group>"; };
-		ACF25D87287E017300D7BFF2 /* LogDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LogDetailView.swift; sourceTree = "<group>"; };
-		ACF25D89287E017A00D7BFF2 /* NewFoodView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NewFoodView.swift; sourceTree = "<group>"; };
-		ACF25D8B287E017F00D7BFF2 /* FoodList.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FoodList.swift; sourceTree = "<group>"; };
-		ACF25D96287E13DA00D7BFF2 /* Log+PreviewProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Log+PreviewProvider.swift"; sourceTree = "<group>"; };
-		ACF25D98287E151500D7BFF2 /* Food+PreviewProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Food+PreviewProvider.swift"; sourceTree = "<group>"; };
+		0AE8CA6ADDC2BAFD46241389 /* Macros.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Macros.swift; sourceTree = "<group>"; };
+		0EF8902D4F146174E61FCB29 /* PlateDraft.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlateDraft.swift; sourceTree = "<group>"; };
+		12C7B20B2179123AF2D5B417 /* ServerConfig.example.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ServerConfig.example.swift; sourceTree = "<group>"; };
+		135AB2D0BC9D86447A55D0AA /* ServerAPI.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ServerAPI.swift; sourceTree = "<group>"; };
+		15928B8A3D45C780F79BC50C /* LogPlatePhotoIntent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LogPlatePhotoIntent.swift; sourceTree = "<group>"; };
+		161B88EE40E3E91083082E4E /* CalorieCounter.xcdatamodel */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcdatamodel; path = CalorieCounter.xcdatamodel; sourceTree = "<group>"; };
+		2AD5411854B0DC524283FD57 /* LoggedFoodEntity.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoggedFoodEntity.swift; sourceTree = "<group>"; };
+		3B1A68AB3F22F7F7528C4A5E /* Formatting.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Formatting.swift; sourceTree = "<group>"; };
+		3C476A1E64D014173D2C66C5 /* FoodStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FoodStore.swift; sourceTree = "<group>"; };
+		3E1E483CB450263E3CA09658 /* Persistence.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Persistence.swift; sourceTree = "<group>"; };
+		46D121DBBBA8FD5C83CC3782 /* FoodEntity.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FoodEntity.swift; sourceTree = "<group>"; };
+		4A8C45D450366428966B497E /* LogFoodIntent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LogFoodIntent.swift; sourceTree = "<group>"; };
+		4C7B2CF306ADA8E7B8D106D8 /* DayLogView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DayLogView.swift; sourceTree = "<group>"; };
+		5C33001D6867D47D2893586E /* IJustAte 2.xcdatamodel */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcdatamodel; path = "IJustAte 2.xcdatamodel"; sourceTree = "<group>"; };
+		7502835BECA94D9BB1F48645 /* MacroSummaryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MacroSummaryView.swift; sourceTree = "<group>"; };
+		775F07FBB2A0A0293706FE2A /* NewFoodView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NewFoodView.swift; sourceTree = "<group>"; };
+		80856B8318E9295BE717E367 /* IJustAteShortcuts.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IJustAteShortcuts.swift; sourceTree = "<group>"; };
+		8DD50685294953607F927AD9 /* IJustAteApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IJustAteApp.swift; sourceTree = "<group>"; };
+		A76283F385DBCC262259DAC5 /* CameraPicker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraPicker.swift; sourceTree = "<group>"; };
+		A76F92223BDCE24F743C47E4 /* ServerConfig.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ServerConfig.swift; sourceTree = "<group>"; };
+		A790BB479B2477E3A634A1EB /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		B12C9D2074B8098C367D47CA /* IJustAte.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = IJustAte.entitlements; sourceTree = "<group>"; };
+		B15A13ACECE86FF5B996CE6C /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		C2FEBCDB414EF6763D4EEE2C /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		E21723B8E06DF852AC66CA08 /* LogEntity.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LogEntity.swift; sourceTree = "<group>"; };
+		F1FC0D5F2235FCB4808AE8F8 /* FoodPickerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FoodPickerView.swift; sourceTree = "<group>"; };
+		F3384E0D85210EACB32D9CDC /* CatalogSync.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CatalogSync.swift; sourceTree = "<group>"; };
+		F4A35EEBB48575413F754CDF /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		F9CCFE2130BE6CFEBF6BD1D9 /* FoodAppEntity.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FoodAppEntity.swift; sourceTree = "<group>"; };
+		FA5289B23D138B3526A668E3 /* PlateReviewView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlateReviewView.swift; sourceTree = "<group>"; };
+		FA5755FAFA47CECD3C933D98 /* EntryDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EntryDetailView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -133,30 +79,13 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		ACBB9D1328BBA19F00A36955 /* Frameworks */ = {
-			isa = PBXFrameworksBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-				ACBB9D1928BBA19F00A36955 /* Intents.framework in Frameworks */,
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
 		AC9D57C5285D0C8B007956D2 = {
 			isa = PBXGroup;
 			children = (
-				AC047771291DE87300EA6ABC /* ServerUpdateMessage.swift */,
-				AC04774E2917FA2700EA6ABC /* LogEntity.swift */,
-				AC0477502917FA2700EA6ABC /* GoalEntity.swift */,
-				AC0477522917FA2700EA6ABC /* UserEntity.swift */,
-				AC0477542917FA2700EA6ABC /* LoggedFoodEntity.swift */,
-				AC45AAA72915AA0100D3C71A /* FoodEntity.swift */,
-				ACD4D87528C269D400D97F61 /* Intents.intentdefinition */,
-				AC9D57D0285D0C8B007956D2 /* IJustAte */,
-				ACBB9D1A28BBA19F00A36955 /* IJustAteIntent */,
-				ACBB9D1728BBA19F00A36955 /* Frameworks */,
+				BB5D8E872B7D45C0EFD70B64 /* IJustAte */,
 				AC9D57CF285D0C8B007956D2 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -165,84 +94,117 @@
 			isa = PBXGroup;
 			children = (
 				AC9D57CE285D0C8B007956D2 /* IJustAte.app */,
-				ACBB9D1628BBA19F00A36955 /* IJustAteIntent.appex */,
 			);
 			name = Products;
 			sourceTree = "<group>";
 		};
-		AC9D57D0285D0C8B007956D2 /* IJustAte */ = {
+		01F914FAFA0C3696DC5F3ED2 /* Preview Content */ = {
 			isa = PBXGroup;
 			children = (
-				ACD4D88428C28A4600D97F61 /* Shared */,
-				ACADD67C28BB9E1700E6531C /* IJustAte.entitlements */,
-				ACF25D8E287E01A500D7BFF2 /* Screens */,
-				AC9D57D1285D0C8B007956D2 /* IJustAteApp.swift */,
-				AC9D57D5285D0C8D007956D2 /* Assets.xcassets */,
-				AC10B7B92892C731000CFDE1 /* CustomButton.swift */,
-				AC9D57DC285D0C8D007956D2 /* IJustAte.xcdatamodeld */,
-				AC9D57D7285D0C8D007956D2 /* Preview Content */,
-			);
-			path = IJustAte;
-			sourceTree = "<group>";
-		};
-		AC9D57D7285D0C8D007956D2 /* Preview Content */ = {
-			isa = PBXGroup;
-			children = (
-				ACF25D96287E13DA00D7BFF2 /* Log+PreviewProvider.swift */,
-				ACF25D98287E151500D7BFF2 /* Food+PreviewProvider.swift */,
-				AC9D57D8285D0C8D007956D2 /* Preview Assets.xcassets */,
-				ACF060892881AC0A002D3017 /* User+PreviewProvider.swift */,
+				C2FEBCDB414EF6763D4EEE2C /* Preview Assets.xcassets */,
 			);
 			path = "Preview Content";
 			sourceTree = "<group>";
 		};
-		ACBB9D1728BBA19F00A36955 /* Frameworks */ = {
+		13CB9448904D13D14C47BDD4 /* Model */ = {
 			isa = PBXGroup;
 			children = (
-				ACBB9D1828BBA19F00A36955 /* Intents.framework */,
+				46D121DBBBA8FD5C83CC3782 /* FoodEntity.swift */,
+				2652B152CC4921AFD4FB82FE /* IJustAte.xcdatamodeld */,
+				E21723B8E06DF852AC66CA08 /* LogEntity.swift */,
+				2AD5411854B0DC524283FD57 /* LoggedFoodEntity.swift */,
+				0AE8CA6ADDC2BAFD46241389 /* Macros.swift */,
 			);
-			name = Frameworks;
+			path = Model;
 			sourceTree = "<group>";
 		};
-		ACBB9D1A28BBA19F00A36955 /* IJustAteIntent */ = {
+		38DF21AEF4612506D6BE5CBE /* Views */ = {
 			isa = PBXGroup;
 			children = (
-				ACD4D87828C2800900D97F61 /* IJustAteIntent.entitlements */,
-				ACBB9D1D28BBA19F00A36955 /* Info.plist */,
-				ACD4D87D28C285AA00D97F61 /* IntentHandler.swift */,
+				F322527572B1F7B97522ADE4 /* Plate */,
+				4C7B2CF306ADA8E7B8D106D8 /* DayLogView.swift */,
+				FA5755FAFA47CECD3C933D98 /* EntryDetailView.swift */,
+				F1FC0D5F2235FCB4808AE8F8 /* FoodPickerView.swift */,
+				F4A35EEBB48575413F754CDF /* HomeView.swift */,
+				7502835BECA94D9BB1F48645 /* MacroSummaryView.swift */,
+				775F07FBB2A0A0293706FE2A /* NewFoodView.swift */,
 			);
-			path = IJustAteIntent;
+			path = Views;
 			sourceTree = "<group>";
 		};
-		ACD4D88428C28A4600D97F61 /* Shared */ = {
+		6D073E8790EA5B8BEFB0DD4C /* Data */ = {
 			isa = PBXGroup;
 			children = (
-				AC9D57DA285D0C8D007956D2 /* IJustAteViewModel.swift */,
-				AC10B7BB2892C763000CFDE1 /* Utils.swift */,
-				AC47246928D1076900076E74 /* PersistentHistoryObserver.swift */,
-				AC47246B28D122E100076E74 /* PersistentContainer.swift */,
-				AC04776B29181C1C00EA6ABC /* IJustAteProps.swift */,
-				E0FF50D1FC9C55500D5C1DDA /* ServerConfig.swift */,
-				144D6BDA002F894A9C7F2261 /* ServerConfig.example.swift */,
+				F3384E0D85210EACB32D9CDC /* CatalogSync.swift */,
+				3C476A1E64D014173D2C66C5 /* FoodStore.swift */,
+				3E1E483CB450263E3CA09658 /* Persistence.swift */,
+				135AB2D0BC9D86447A55D0AA /* ServerAPI.swift */,
+			);
+			path = Data;
+			sourceTree = "<group>";
+		};
+		9021D2FAC036FC5D483E9E11 /* Utilities */ = {
+			isa = PBXGroup;
+			children = (
+				3B1A68AB3F22F7F7528C4A5E /* Formatting.swift */,
+			);
+			path = Utilities;
+			sourceTree = "<group>";
+		};
+		B46A6AFB1DC88CE23F6E63F1 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				12C7B20B2179123AF2D5B417 /* ServerConfig.example.swift */,
+				A76F92223BDCE24F743C47E4 /* ServerConfig.swift */,
 			);
 			path = Shared;
 			sourceTree = "<group>";
 		};
-		ACF25D8E287E01A500D7BFF2 /* Screens */ = {
+		BB5D8E872B7D45C0EFD70B64 /* IJustAte */ = {
 			isa = PBXGroup;
 			children = (
-				AC10B7BD2892C7A6000CFDE1 /* SwipableLogContainer.swift */,
-				AC04776929180FF800EA6ABC /* LogCard.swift */,
-				ACF060872881A3F0002D3017 /* HomeView.swift */,
-				ACF060852881A2FC002D3017 /* LoginView.swift */,
-				AC9D57D3285D0C8B007956D2 /* ContentView.swift */,
-				ACF25D85287E016F00D7BFF2 /* FoodDetailView.swift */,
-				ACF25D87287E017300D7BFF2 /* LogDetailView.swift */,
-				AC04776E291DB2C600EA6ABC /* LoggedFoodItem.swift */,
-				ACF25D89287E017A00D7BFF2 /* NewFoodView.swift */,
-				ACF25D8B287E017F00D7BFF2 /* FoodList.swift */,
+				D1D0524B025E57AFFF263442 /* App */,
+				6D073E8790EA5B8BEFB0DD4C /* Data */,
+				EBCCA996553CC6370DA02F12 /* Intents */,
+				13CB9448904D13D14C47BDD4 /* Model */,
+				01F914FAFA0C3696DC5F3ED2 /* Preview Content */,
+				B46A6AFB1DC88CE23F6E63F1 /* Shared */,
+				9021D2FAC036FC5D483E9E11 /* Utilities */,
+				38DF21AEF4612506D6BE5CBE /* Views */,
+				A790BB479B2477E3A634A1EB /* Assets.xcassets */,
+				B12C9D2074B8098C367D47CA /* IJustAte.entitlements */,
+				B15A13ACECE86FF5B996CE6C /* Info.plist */,
 			);
-			path = Screens;
+			path = IJustAte;
+			sourceTree = "<group>";
+		};
+		D1D0524B025E57AFFF263442 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				8DD50685294953607F927AD9 /* IJustAteApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		EBCCA996553CC6370DA02F12 /* Intents */ = {
+			isa = PBXGroup;
+			children = (
+				F9CCFE2130BE6CFEBF6BD1D9 /* FoodAppEntity.swift */,
+				80856B8318E9295BE717E367 /* IJustAteShortcuts.swift */,
+				4A8C45D450366428966B497E /* LogFoodIntent.swift */,
+				15928B8A3D45C780F79BC50C /* LogPlatePhotoIntent.swift */,
+			);
+			path = Intents;
+			sourceTree = "<group>";
+		};
+		F322527572B1F7B97522ADE4 /* Plate */ = {
+			isa = PBXGroup;
+			children = (
+				A76283F385DBCC262259DAC5 /* CameraPicker.swift */,
+				0EF8902D4F146174E61FCB29 /* PlateDraft.swift */,
+				FA5289B23D138B3526A668E3 /* PlateReviewView.swift */,
+			);
+			path = Plate;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -255,36 +217,17 @@
 				AC9D57CA285D0C8B007956D2 /* Sources */,
 				AC9D57CB285D0C8B007956D2 /* Frameworks */,
 				AC9D57CC285D0C8B007956D2 /* Resources */,
-				ACBB9D2428BBA19F00A36955 /* Embed Foundation Extensions */,
 			);
 			buildRules = (
 			);
 			dependencies = (
-				ACBB9D1F28BBA19F00A36955 /* PBXTargetDependency */,
 			);
 			name = IJustAte;
 			packageProductDependencies = (
 			);
-			productName = CalorieCounter;
+			productName = IJustAte;
 			productReference = AC9D57CE285D0C8B007956D2 /* IJustAte.app */;
 			productType = "com.apple.product-type.application";
-		};
-		ACBB9D1528BBA19F00A36955 /* IJustAteIntent */ = {
-			isa = PBXNativeTarget;
-			buildConfigurationList = ACBB9D2128BBA19F00A36955 /* Build configuration list for PBXNativeTarget "IJustAteIntent" */;
-			buildPhases = (
-				ACBB9D1228BBA19F00A36955 /* Sources */,
-				ACBB9D1328BBA19F00A36955 /* Frameworks */,
-				ACBB9D1428BBA19F00A36955 /* Resources */,
-			);
-			buildRules = (
-			);
-			dependencies = (
-			);
-			name = IJustAteIntent;
-			productName = CalorieCounterIntent;
-			productReference = ACBB9D1628BBA19F00A36955 /* IJustAteIntent.appex */;
-			productType = "com.apple.product-type.app-extension";
 		};
 /* End PBXNativeTarget section */
 
@@ -299,13 +242,10 @@
 					AC9D57CD285D0C8B007956D2 = {
 						CreatedOnToolsVersion = 13.4.1;
 					};
-					ACBB9D1528BBA19F00A36955 = {
-						CreatedOnToolsVersion = 13.4.1;
-					};
 				};
 			};
 			buildConfigurationList = AC9D57C9285D0C8B007956D2 /* Build configuration list for PBXProject "IJustAte" */;
-			compatibilityVersion = "Xcode 13.0";
+			compatibilityVersion = "Xcode 14.0";
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
@@ -313,14 +253,11 @@
 				Base,
 			);
 			mainGroup = AC9D57C5285D0C8B007956D2;
-			packageReferences = (
-			);
 			productRefGroup = AC9D57CF285D0C8B007956D2 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
 				AC9D57CD285D0C8B007956D2 /* IJustAte */,
-				ACBB9D1528BBA19F00A36955 /* IJustAteIntent */,
 			);
 		};
 /* End PBXProject section */
@@ -330,15 +267,8 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				AC9D57D9285D0C8D007956D2 /* Preview Assets.xcassets in Resources */,
-				AC9D57D6285D0C8D007956D2 /* Assets.xcassets in Resources */,
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		ACBB9D1428BBA19F00A36955 /* Resources */ = {
-			isa = PBXResourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
+				8129F14CCED59281CFD62337 /* Preview Assets.xcassets in Resources */,
+				A6070B9CF28E71610AA267AE /* Assets.xcassets in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -349,71 +279,35 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				ACF25D8C287E017F00D7BFF2 /* FoodList.swift in Sources */,
-				ACF25D97287E13DA00D7BFF2 /* Log+PreviewProvider.swift in Sources */,
-				AC04776C29181C1C00EA6ABC /* IJustAteProps.swift in Sources */,
-				4C7346298E6B9912532AF3DD /* ServerConfig.swift in Sources */,
-				AC45AAA92915AA0100D3C71A /* FoodEntity.swift in Sources */,
-				AC0477562917FA2700EA6ABC /* LogEntity.swift in Sources */,
-				AC04776A29180FF900EA6ABC /* LogCard.swift in Sources */,
-				AC10B7BE2892C7A6000CFDE1 /* SwipableLogContainer.swift in Sources */,
-				AC04775A2917FA2700EA6ABC /* GoalEntity.swift in Sources */,
-				AC10B7BC2892C763000CFDE1 /* Utils.swift in Sources */,
-				ACF060882881A3F0002D3017 /* HomeView.swift in Sources */,
-				ACD4D87F28C285BF00D97F61 /* IntentHandler.swift in Sources */,
-				ACF25D8A287E017A00D7BFF2 /* NewFoodView.swift in Sources */,
-				ACF25D88287E017300D7BFF2 /* LogDetailView.swift in Sources */,
-				AC47246A28D1076900076E74 /* PersistentHistoryObserver.swift in Sources */,
-				AC9D57DB285D0C8D007956D2 /* IJustAteViewModel.swift in Sources */,
-				AC47246C28D122E100076E74 /* PersistentContainer.swift in Sources */,
-				AC9D57D4285D0C8B007956D2 /* ContentView.swift in Sources */,
-				ACF25D99287E151500D7BFF2 /* Food+PreviewProvider.swift in Sources */,
-				AC0477622917FA2700EA6ABC /* LoggedFoodEntity.swift in Sources */,
-				ACF0608A2881AC0A002D3017 /* User+PreviewProvider.swift in Sources */,
-				AC04776F291DB2C600EA6ABC /* LoggedFoodItem.swift in Sources */,
-				AC9D57DE285D0C8D007956D2 /* IJustAte.xcdatamodeld in Sources */,
-				AC10B7BA2892C731000CFDE1 /* CustomButton.swift in Sources */,
-				AC04775E2917FA2700EA6ABC /* UserEntity.swift in Sources */,
-				ACF25D86287E016F00D7BFF2 /* FoodDetailView.swift in Sources */,
-				ACF060862881A2FC002D3017 /* LoginView.swift in Sources */,
-				AC047772291DE87300EA6ABC /* ServerUpdateMessage.swift in Sources */,
-				ACD4D87628C269D400D97F61 /* Intents.intentdefinition in Sources */,
-				AC9D57D2285D0C8B007956D2 /* IJustAteApp.swift in Sources */,
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		ACBB9D1228BBA19F00A36955 /* Sources */ = {
-			isa = PBXSourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-				ACD4D87E28C285AA00D97F61 /* IntentHandler.swift in Sources */,
-				AC0477572917FA2700EA6ABC /* LogEntity.swift in Sources */,
-				ACD4D88028C285E900D97F61 /* IJustAteViewModel.swift in Sources */,
-				AC109C492926C32A009166A3 /* User+PreviewProvider.swift in Sources */,
-				ACD4D88228C28A2300D97F61 /* Utils.swift in Sources */,
-				AC04776D29181C1C00EA6ABC /* IJustAteProps.swift in Sources */,
-				31669CAD04DA0F23EA8A8380 /* ServerConfig.swift in Sources */,
-				AC109C472926C202009166A3 /* GoalEntity.swift in Sources */,
-				AC0477632917FA2700EA6ABC /* LoggedFoodEntity.swift in Sources */,
-				ACD4D88128C28A1000D97F61 /* IJustAte.xcdatamodeld in Sources */,
-				AC47246D28D122E100076E74 /* PersistentContainer.swift in Sources */,
-				AC47246E28D1248200076E74 /* PersistentHistoryObserver.swift in Sources */,
-				AC45AAAA2915AA0100D3C71A /* FoodEntity.swift in Sources */,
-				AC109C482926C205009166A3 /* UserEntity.swift in Sources */,
-				ACD4D87728C269D400D97F61 /* Intents.intentdefinition in Sources */,
-				AC047773291E86D600EA6ABC /* ServerUpdateMessage.swift in Sources */,
+				3B0F52FFC17D100CF63025A8 /* IJustAteApp.swift in Sources */,
+				B6701697664DA501BF13FD7A /* CatalogSync.swift in Sources */,
+				DC303917C79001E3E2E50C94 /* FoodStore.swift in Sources */,
+				5C724BAD9B7C14FDF10BA0F7 /* Persistence.swift in Sources */,
+				2934F4223F57025AE7E4938C /* ServerAPI.swift in Sources */,
+				B47CFFCED39996F025212A39 /* FoodAppEntity.swift in Sources */,
+				029A01C74F73357FA7E24C4E /* IJustAteShortcuts.swift in Sources */,
+				CE7DD75141D7E8B6C7A5FC60 /* LogFoodIntent.swift in Sources */,
+				02F83F55D464F38B31991F45 /* LogPlatePhotoIntent.swift in Sources */,
+				9C65E411AC22CFF7BFEDEEDF /* FoodEntity.swift in Sources */,
+				F397C52F7311E900C20527D8 /* IJustAte.xcdatamodeld in Sources */,
+				E6376546D71EDF15892D863D /* LogEntity.swift in Sources */,
+				07A0EB681D0A4B00D653BF84 /* LoggedFoodEntity.swift in Sources */,
+				4D671793A35D7F59D732246C /* Macros.swift in Sources */,
+				813B1AAE01BE3A1ED5577305 /* ServerConfig.swift in Sources */,
+				6883D09BA3A04FB4D38CFACA /* Formatting.swift in Sources */,
+				FA1A1E4D6B441BE3354CC43E /* CameraPicker.swift in Sources */,
+				A3C1FBC44743D19B746E9B75 /* PlateDraft.swift in Sources */,
+				DD569D4A9D716DAD65DB33A6 /* PlateReviewView.swift in Sources */,
+				1FD552D73C2FFCE12058A070 /* DayLogView.swift in Sources */,
+				491BF4A3FF8288221AD2F5B7 /* EntryDetailView.swift in Sources */,
+				9C519B1119547FC57CE14B55 /* FoodPickerView.swift in Sources */,
+				F561F4AC40E7AB1B191ABC79 /* HomeView.swift in Sources */,
+				60399AD04B81F062CD78B1DF /* MacroSummaryView.swift in Sources */,
+				8DD8E9D7EFB0111C56B3F134 /* NewFoodView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
-
-/* Begin PBXTargetDependency section */
-		ACBB9D1F28BBA19F00A36955 /* PBXTargetDependency */ = {
-			isa = PBXTargetDependency;
-			target = ACBB9D1528BBA19F00A36955 /* IJustAteIntent */;
-			targetProxy = ACBB9D1E28BBA19F00A36955 /* PBXContainerItemProxy */;
-		};
-/* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
 		AC9D57DF285D0C8D007956D2 /* Debug */ = {
@@ -466,7 +360,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 15.5;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
 				MTL_FAST_MATH = YES;
 				ONLY_ACTIVE_ARCH = YES;
@@ -520,7 +414,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 15.5;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
 				SDKROOT = iphoneos;
@@ -545,13 +439,13 @@
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = IJustAte/Info.plist;
-				INFOPLIST_KEY_NSSiriUsageDescription = "Siri support is used to log new foods.";
+				INFOPLIST_KEY_CFBundleDisplayName = IJustAte;
+				INFOPLIST_KEY_NSCameraUsageDescription = "IJustAte photographs your plate to estimate what you ate.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				INFOPLIST_KEY_UIUserInterfaceStyle = Light;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -581,13 +475,13 @@
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = IJustAte/Info.plist;
-				INFOPLIST_KEY_NSSiriUsageDescription = "Siri support is used to log new foods.";
+				INFOPLIST_KEY_CFBundleDisplayName = IJustAte;
+				INFOPLIST_KEY_NSCameraUsageDescription = "IJustAte photographs your plate to estimate what you ate.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				INFOPLIST_KEY_UIUserInterfaceStyle = Light;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -596,62 +490,6 @@
 				PRODUCT_BUNDLE_IDENTIFIER = com.davidsonpoole.IJustAte;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				PROVISIONING_PROFILE_SPECIFIER = "";
-				SWIFT_EMIT_LOC_STRINGS = YES;
-				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
-			};
-			name = Release;
-		};
-		ACBB9D2228BBA19F00A36955 /* Debug */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				CODE_SIGN_ENTITLEMENTS = IJustAteIntent/IJustAteIntent.entitlements;
-				CODE_SIGN_IDENTITY = "Apple Development";
-				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = CDDM35J57H;
-				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_FILE = IJustAteIntent/Info.plist;
-				INFOPLIST_KEY_CFBundleDisplayName = IJustAteIntent;
-				INFOPLIST_KEY_NSHumanReadableCopyright = "";
-				INTENTS_CODEGEN_LANGUAGE = Swift;
-				LD_RUNPATH_SEARCH_PATHS = (
-					"$(inherited)",
-					"@executable_path/Frameworks",
-					"@executable_path/../../Frameworks",
-				);
-				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.davidsonpoole.IJustAte.IJustAteIntent;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				SKIP_INSTALL = YES;
-				SWIFT_EMIT_LOC_STRINGS = YES;
-				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
-			};
-			name = Debug;
-		};
-		ACBB9D2328BBA19F00A36955 /* Release */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				CODE_SIGN_ENTITLEMENTS = IJustAteIntent/IJustAteIntent.entitlements;
-				CODE_SIGN_IDENTITY = "Apple Development";
-				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = CDDM35J57H;
-				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_FILE = IJustAteIntent/Info.plist;
-				INFOPLIST_KEY_CFBundleDisplayName = IJustAteIntent;
-				INFOPLIST_KEY_NSHumanReadableCopyright = "";
-				INTENTS_CODEGEN_LANGUAGE = Swift;
-				LD_RUNPATH_SEARCH_PATHS = (
-					"$(inherited)",
-					"@executable_path/Frameworks",
-					"@executable_path/../../Frameworks",
-				);
-				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.davidsonpoole.IJustAte.IJustAteIntent;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				SKIP_INSTALL = YES;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
@@ -679,24 +517,16 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		ACBB9D2128BBA19F00A36955 /* Build configuration list for PBXNativeTarget "IJustAteIntent" */ = {
-			isa = XCConfigurationList;
-			buildConfigurations = (
-				ACBB9D2228BBA19F00A36955 /* Debug */,
-				ACBB9D2328BBA19F00A36955 /* Release */,
-			);
-			defaultConfigurationIsVisible = 0;
-			defaultConfigurationName = Release;
-		};
 /* End XCConfigurationList section */
 
 /* Begin XCVersionGroup section */
-		AC9D57DC285D0C8D007956D2 /* IJustAte.xcdatamodeld */ = {
+		2652B152CC4921AFD4FB82FE /* IJustAte.xcdatamodeld */ = {
 			isa = XCVersionGroup;
 			children = (
-				AC9D57DD285D0C8D007956D2 /* CalorieCounter.xcdatamodel */,
+				161B88EE40E3E91083082E4E /* CalorieCounter.xcdatamodel */,
+				5C33001D6867D47D2893586E /* IJustAte 2.xcdatamodel */,
 			);
-			currentVersion = AC9D57DD285D0C8D007956D2 /* CalorieCounter.xcdatamodel */;
+			currentVersion = 5C33001D6867D47D2893586E /* IJustAte 2.xcdatamodel */;
 			path = IJustAte.xcdatamodeld;
 			sourceTree = "<group>";
 			versionGroupType = wrapper.xcdatamodel;

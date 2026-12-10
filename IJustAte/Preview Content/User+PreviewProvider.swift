@@ -1,4 +1,0 @@
-//
-//  User+PreviewProvider.swift
-//  CalorieCounter
-//

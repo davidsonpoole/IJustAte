@@ -2,9 +2,17 @@
 
 An iOS calorie and macro tracker. One log per day, holding foods picked from a
 local catalog that syncs from [ijustate-server](https://github.com/davidsonpoole/ijustate-server).
-Foods can also be logged by voice through a Siri shortcut ("Add Food").
 
-SwiftUI + Core Data, iOS 15.5+, no third-party dependencies.
+Three ways to log:
+
+- **Search**: tap Add Food, tap foods. The sheet stays open for a whole meal.
+- **Siri**: "Log oatmeal in IJustAte", "IJustAte banana", or "Log food in
+  IJustAte" and answer the question. Works without setup in the Shortcuts app.
+- **Photo**: tap Snap Plate (or say "Snap my plate in IJustAte"). The server
+  asks Claude what is on the plate, matches each item to your catalog where it
+  can, and estimates servings. You review and fix the list before it is logged.
+
+SwiftUI + Core Data + App Intents, iOS 17+, no third-party dependencies.
 
 ## Setup
 
@@ -28,22 +36,33 @@ home and on cellular, with no port forwarding and no certificate to manage.
 **This device must have Tailscale installed and connected**, or the app cannot
 reach the server at all; there is no fallback path by design.
 
-## Targets
+Photo logging also needs `ANTHROPIC_API_KEY` set on the server (see its
+README). Without it the rest of the app works and the photo screen says what is
+missing.
 
-| Target | Purpose |
+## Layout
+
+| Folder | What's there |
 | --- | --- |
-| `IJustAte` | The app |
-| `IJustAteIntent` | Siri extension handling `AddFoodIntent` |
+| `App/` | App entry point, `AppRouter` (lets Siri open the camera) |
+| `Data/` | `Persistence` (Core Data stack), `FoodStore` (every write), `CatalogSync`, `ServerAPI` |
+| `Model/` | Core Data entities, `Macros`, the data model |
+| `Intents/` | App Intents and the Siri phrases (`IJustAteShortcuts`) |
+| `Views/` | Screens; `Views/Plate/` is the camera and photo review flow |
 
-Both share one Core Data store via the app group
-`group.com.davidsonpoole.ijustate`; `PersistentHistoryObserver` keeps the two
-processes' contexts in sync.
+Siri runs in the app's own process through App Intents, so there is no
+extension target. The store stays in the app group container
+`group.com.davidsonpoole.ijustate`, where earlier versions kept it.
+
+Log entries have a `servings` count (data model version 2). Existing entries
+migrate automatically with 1 serving.
 
 ## Food catalog
 
 Foods are either **local** (`FoodEntity.local == true`, created on-device) or
 **global** (synced from the server, approved there first). Creating a food saves
-it locally and submits it to the server for approval. When an approved food
+it locally and, unless you turn off "Share with the catalog", submits it to the
+server for approval. Foods created from a photo stay local. When an approved food
 arrives with the same name as a local one, `mergeDuplicateFood` promotes it:
 existing log entries are repointed at the global copy and the local one is
 deleted.
