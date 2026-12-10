@@ -14,6 +14,9 @@ Three ways to log:
 
 SwiftUI + Core Data + App Intents, iOS 17+, no third-party dependencies.
 
+There is also a [web version](#web-app) in `web/`, served by ijustate-server
+to any browser on the tailnet.
+
 ## Setup
 
 The server address is not committed. Create your own config before building:
@@ -70,3 +73,33 @@ deleted.
 The client sends the last timestamp it received as `?time=` to fetch only what
 changed. A `reset` in the response means "replace the global catalog with this
 payload"; the client ignores a reset that arrives with no foods.
+
+## Web app
+
+`web/` is the same app for any browser: plain HTML, CSS and ES modules, no
+build step and no dependencies. ijustate-server serves it at its site root
+(set `WEB_APP_DIR` to this folder; see the server README), so it shares an
+origin with the API and has no server address to configure.
+
+It covers search, new foods, servings, day navigation, and Snap Plate. On a
+phone, Snap Plate opens the camera and the button beside it opens the photo
+library; on a computer both open a file picker. Siri is iOS-only.
+
+The catalog and your log live in the browser's `localStorage`, the way the iOS
+app keeps them on the phone: nothing is logged on the server, and each browser
+has its own log, separate from the iOS app's. Add the page to your home screen
+to install it as an app; installed web apps are exempt from Safari's
+clearing of site data for sites you haven't visited in a while.
+
+| File | What's there |
+| --- | --- |
+| `js/store.js` | The catalog and log, and every write (the port of `FoodStore`) |
+| `js/sync.js` | Catalog sync (`CatalogSync`) |
+| `js/api.js` | Server calls (`ServerAPI`) |
+| `js/app.js` | Home: the day's totals and entries, entry detail |
+| `js/picker.js` | Add Food, New Food, and the food chooser |
+| `js/plate.js` | Snap Plate review and the per-item editor |
+| `js/ui.js` | DOM helpers, formatting, and the screen stack |
+
+The server reads these files at startup, so run `make restart` in the server
+repo after changing them.
