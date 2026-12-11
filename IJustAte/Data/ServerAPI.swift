@@ -130,6 +130,10 @@ enum ServerAPI {
         return url
     }
 
+    // foods/vision.py errors are {"error": ...}; DRF's (throttling etc.) are {"detail": ...}.
+    // At type scope because Swift doesn't allow types nested in generic functions.
+    private struct ErrorBody: Decodable { let error: String?; let detail: String? }
+
     private static func send<T: Decodable>(_ request: URLRequest, session: URLSession) async throws -> T {
         let result: (Data, URLResponse)
         do {
@@ -145,8 +149,6 @@ enum ServerAPI {
             throw ServerError(message: "The server sent an unexpected response.")
         }
         guard (200...299).contains(http.statusCode) else {
-            // foods/vision.py errors are {"error": ...}; DRF's (throttling etc.) are {"detail": ...}.
-            struct ErrorBody: Decodable { let error: String?; let detail: String? }
             let body = try? JSONDecoder().decode(ErrorBody.self, from: data)
             throw ServerError(message: body?.error ?? body?.detail ?? "The server returned an error (\(http.statusCode)).")
         }
