@@ -69,11 +69,14 @@ struct HomeView: View {
                     .frame(maxWidth: .infinity)
             }
             .buttonStyle(.borderedProminent)
-            .contextMenu {
-                Button("Choose from Library", systemImage: "photo.on.rectangle") {
-                    showingLibrary = true
-                }
+
+            Button {
+                showingLibrary = true
+            } label: {
+                Label("Choose from Library", systemImage: "photo.on.rectangle")
+                    .labelStyle(.iconOnly)
             }
+            .buttonStyle(.bordered)
 
             Button {
                 showingFoodPicker = true
