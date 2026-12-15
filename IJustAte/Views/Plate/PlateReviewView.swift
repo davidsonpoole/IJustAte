@@ -15,6 +15,9 @@ struct PlateReviewView: View {
     @State private var phase: Phase = .analyzing
     @State private var drafts: [PlateDraft] = []
     @State private var note = ""
+    /// `.task` re-runs whenever this screen reappears, e.g. on coming back from
+    /// an item's editor. Analyse only once, or the edits would be thrown away.
+    @State private var analyzedOnce = false
 
     private enum Phase: Equatable {
         case analyzing
@@ -67,7 +70,11 @@ struct PlateReviewView: View {
                         .disabled(phase != .ready || selectedCount == 0)
                 }
             }
-            .task { await analyze() }
+            .task {
+                guard !analyzedOnce else { return }
+                analyzedOnce = true
+                await analyze()
+            }
         }
         .interactiveDismissDisabled(phase == .ready && selectedCount > 0)
     }
@@ -137,7 +144,8 @@ struct PlateReviewView: View {
             drafts = items.map { PlateDraft($0, store: store) }
             phase = .ready
         } catch is CancellationError {
-            return
+            // Don't leave the screen stuck on "Looking at your plate…".
+            phase = drafts.isEmpty ? .failed("The analysis was interrupted.") : .ready
         } catch {
             phase = .failed(error.localizedDescription)
         }
